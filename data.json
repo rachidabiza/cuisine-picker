@@ -57,16 +57,13 @@
     "Ukraine",
     "Uruguay",
     "Uzbekistan",
-    "Vietnam"
+    "Vietnam",
+    "Bangladesh"
   ],
   "historyList": [
     {
       "name": "Haiti",
       "date": "Initial Setup (Month #1)"
-    },
-    {
-      "name": "Bangladesh",
-      "date": "December 5, 2026"
     }
   ]
 }
