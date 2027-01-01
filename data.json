@@ -30,7 +30,6 @@
     "Lebanon",
     "Madagascar",
     "Malaysia",
-    "Mauritius",
     "Mexico",
     "Mongolia",
     "Morocco",
@@ -69,6 +68,10 @@
       "name": "India",
       "date": "December 30, 2026 (Selected)",
       "restaurant": "VIRSA (real taste of India)"
+    },
+    {
+      "name": "Mauritius",
+      "date": "December 31, 2026"
     }
   ]
 }
